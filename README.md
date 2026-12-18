@@ -24,7 +24,7 @@
 {
   "ism": "Yaxyobek",
   "kasb": "Software Developer",
-  "joylashuv": "Toshkent, O'zbekiston",
+  "joylashuv": "O'zbekiston , Farg'ona viloyati",
   "hozirOrganyapman": ["TypeScript", "Docker", "System Design"],
   "yondashuv": "Oddiy yechim, toza arxitektura, to'liq nazorat",
   "aloqa": "yaxyobek3464@gmail.com"
