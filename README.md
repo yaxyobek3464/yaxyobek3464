@@ -1,4 +1,4 @@
-<h1 align="center">👋 Salom, men [Ismingiz]</h1>
+<h1 align="center">👋 Salom, men Yaxyobek</h1>
 
 <p align="center">
   <b>[Kasbingiz, masalan: Full-Stack Developer]</b> | Toshkent, O'zbekiston 🇺🇿
